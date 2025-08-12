@@ -3,7 +3,7 @@ import json
 with open("products.json", "r") as file:
     products = json.load(file)
 
-print("All products:")
+
 
 # List all products
 for p in products:
