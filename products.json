@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "price": 1200,
+        "company": "Dell",
+        "color":"red"
+    },
+    {
+        "id": 2,
+        "name": "Mouse",
+        "price": 25,
+        "company": "Lenovo",
+        "color":"black"
+    },
+    {
+        "id": 3,
+        "name": "Keyboard",
+        "price": 45,
+        "company": "Apple",
+        "color":"white"
+    },
+    {
+        "id": 4,
+        "name": "Monitor",
+        "price": 450,
+        "company": "Apple",
+        "color":"black"
+    },
+    {
+        "id": 5,
+        "name": "Mouse Pad",
+        "price": 15,
+        "company": "Accessories hub",
+        "color":"black"
+    }
+]
